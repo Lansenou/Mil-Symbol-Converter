@@ -5,7 +5,7 @@
   },
   "mil-sym-ts": {
     "url": "https://github.com/missioncommand/mil-sym-ts.git",
-    "commit": "9f3c5512ecc8b9458da32328991b899910dafe7b"
+    "commit": "30d951d1b4a33fa77f62a418846aefae8c9ea63a"
   },
   "siso-ref-010": {
     "url": "https://github.com/open-dis/opendis7-source-generator.git",
